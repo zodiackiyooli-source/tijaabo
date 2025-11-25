@@ -1,0 +1,147 @@
+:root{
+  --accent:#e94e1b;
+  --white:#ffffff;
+  --black:#222;
+  --header-height:72px;
+  --max-width:1200px;
+  --container-padding:24px;
+  --font-sans:'Montserrat', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%;}
+body{
+  margin:0;
+  font-family:var(--font-sans);
+  background:var(--white);
+  color:var(--black);
+}
+
+/* container */
+.container{
+  max-width:var(--max-width);
+  margin:0 auto;
+  padding:0 var(--container-padding);
+}
+
+/* header */
+.site-header{
+  background:var(--white);
+  color:var(--black);
+  position:sticky;
+  top:0;
+  z-index:20;
+  box-shadow:0 2px 8px rgba(0,0,0,0.05);
+}
+.header-inner{
+  height:var(--header-height);
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+.logo img{
+  height:36px;
+}
+.main-nav{
+  display:flex;
+  gap:28px;
+}
+.main-nav a{
+  text-decoration:none;
+  color:var(--black);
+  font-weight:500;
+  font-size:14px;
+}
+
+/* hero */
+.hero{
+  background:var(--accent);
+  padding:64px 0;
+  color:var(--white);
+}
+.hero-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:40px;
+  align-items:center;
+}
+.hero-left h1{
+  margin:0 0 18px 0;
+  font-size:60px;
+  font-weight:800;
+  line-height:1;
+}
+.hero-left .lead{
+  font-size:18px;
+  font-weight:300;
+  max-width:600px;
+}
+.learn-more{
+  color:var(--white);
+  text-decoration:underline;
+  font-weight:600;
+}
+
+/* hero right */
+.image-card img{
+  width:100%;
+  margin-top:150px;
+  border-radius:180px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.25);
+}
+.video-caption{
+  margin-top:150px;
+  font-size:16px;
+  border-radius:180px;
+  color:rgba(255,255,255,0.95);
+}
+
+/* who we are section */
+.who-we-are{
+  padding:80px 0;
+  background:#f8f8f8;
+}
+.who-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:40px;
+  align-items:center;
+}
+.who-text h2{
+  color:var(--accent);
+  font-size:36px;
+  margin-bottom:16px;
+}
+.who-text p{
+  font-size:18px;
+  color:#333;
+  line-height:1.6;
+}
+.who-image img{
+  width:60%;
+  border-radius:120px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* responsive */
+@media(max-width:900px){
+  .hero-grid, .who-grid{
+    grid-template-columns:1fr;
+  }
+  .hero-left h1{
+    font-size:42px;
+  }
+}
+/* img{
+    position: absolute;
+    top: 250px;
+    left: 200px;
+    width: 10px;
+} */
+ /* img {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 120px;
+   height: auto;
+} */
